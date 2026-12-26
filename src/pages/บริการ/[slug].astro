@@ -1,4 +1,5 @@
 ---
+import IntakeTip from '../../components/IntakeTip.astro';
 import SellerGuide from '../../components/SellerGuide.astro';
 import { getCollection, render } from 'astro:content';
 import ServiceLayout from '../../layouts/ServiceLayout.astro';
@@ -84,6 +85,7 @@ const jsonLd = [
 ---
 
 <ServiceLayout
+  seoTitle={metaOverride?.title}
   frontmatter={{ title, description, category, faqs: displayFaqs }}
   canonical={canonical}
   ogImage={ogImage}
@@ -97,6 +99,7 @@ const jsonLd = [
     <Breadcrumbs items={breadcrumbItems} />
   </div>
   {canonical === '/บริการ/รับซื้อ-เครื่องเกม-อุบล/' && <SellerGuide />}
+  <IntakeTip path={canonical} />
   <Content />
 
   <div slot="after-content">

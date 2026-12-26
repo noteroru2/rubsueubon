@@ -15,12 +15,15 @@ from urllib.parse import unquote, urljoin, urlsplit
 BASE = 'b851bb02f2dcfe08ce848d72055532cc22bf0067'
 PAGE = 'https://รับซื้ออุบล.com/บริการ/รับซื้อ-เครื่องเกม-อุบล/'
 SEO = 'src/components/SEO.astro'
-BLOBS = {'src/components/SellerGuide.astro': 'e29cc49c873bff1558f775aabbefca0d692b7615',
+BLOBS = {'src/layouts/ServiceLayout.astro': 'feda850430632bc9f0960671a15aa34d0e4de207',
+ 'src/pages/ซ่อม/[slug].astro': 'da65df023a9965443ec5955e80ab891f5fa7a9bf',
+ 'src/components/IntakeTip.astro': '21d319285deab2e2d0e128c60689cdfa41d40632',
+ 'src/components/SellerGuide.astro': 'e29cc49c873bff1558f775aabbefca0d692b7615',
  'package.json': '85efd1bd2ef1059b46eb9a9e380d4518fab72821',
  'src/components/SEO.astro': 'a3c88c4cf785e001c81e8f6d4b6bbcd2828218a9',
- 'src/config/u1-seo-overrides.ts': '603b14f8c5bc86ea5cc2e5ab5ae9e184c1f2fbab',
+ 'src/config/u1-seo-overrides.ts': '791696615a756608d6638bb06acc49d134ce43c2',
  'src/config/urls.ts': '3aa5b634a4db1b2bae29c92cdd9afc6f68432da9',
- 'src/pages/บริการ/[slug].astro': '90103204d24695c48d5d1de94a861bc29c889686'}
+ 'src/pages/บริการ/[slug].astro': 'f98b215c131cbb2ca766e627544860eec191a8fd'}
 
 
 def require(ok, reason):

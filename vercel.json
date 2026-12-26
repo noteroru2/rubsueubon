@@ -11,6 +11,18 @@
       "destination": "https://xn--c3c3ab7an0ca2a0dm8p.com/:path*",
       "permanent": true
     },
+    {"source":"/บริการ/รับซื้อกล้อง/sony-a7-iv/","destination":"/บริการ/รับซื้อกล้อง-อุบล/sony-a7-iv/","permanent":true},
+    {"source":"/บริการ/รับซื้อกล้อง/sony-a7-iii/","destination":"/บริการ/รับซื้อกล้อง-อุบล/sony-a7-iii/","permanent":true},
+    {"source":"/บริการ/รับซื้อกล้อง/sony-a7c/","destination":"/บริการ/รับซื้อกล้อง-อุบล/sony-a7c/","permanent":true},
+    {"source":"/พื้นที่/นาตาล/","destination":"/พื้นที่/na-tan/","permanent":true},
+    {"source":"/พื้นที่/ศรีเมืองใหม่/","destination":"/พื้นที่/si-mueang-mai/","permanent":true},
+    {"source":"/พื้นที่/นาจะหลวย/","destination":"/พื้นที่/na-chaluai/","permanent":true},
+    {"source":"/พื้นที่/น้ำขุ่น/","destination":"/พื้นที่/nam-khun/","permanent":true},
+    {"source":"/พื้นที่/กุดข้าวปุ้น/","destination":"/พื้นที่/kut-khaopun/","permanent":true},
+    {"source":"/พื้นที่/นาเยีย/","destination":"/พื้นที่/na-yia/","permanent":true},
+    {"source":"/พื้นที่/โพธิ์ไทร/","destination":"/พื้นที่/pho-sai/","permanent":true},
+    {"source":"/พื้นที่/สว่างวีระวงศ์/","destination":"/พื้นที่/sawang-wirawong/","permanent":true},
+    {"source":"/พื้นที่/สำโรง/","destination":"/พื้นที่/samrong/","permanent":true},
     {
       "source": "/ฟู้นที้/det-udom/",
       "destination": "/พื้นที่/det-udom/",
