@@ -10,6 +10,7 @@ import { productFaqs } from '../lib/product-faqs';
 import RelatedEvidence from '../components/RelatedEvidence.astro';
 
 export interface Props {
+  seoTitle?: string;
   frontmatter: {
     title: string;
     description: string;
@@ -27,7 +28,7 @@ export interface Props {
 
 const LINE_URL = 'https://line.me/R/ti/p/@buyhub';
 
-const { frontmatter, canonical, ogImage, featuredImage, keywords, jsonLd = [], quickAnswer: suppliedQuickAnswer, slug = '' } = Astro.props;
+const { seoTitle, frontmatter, canonical, ogImage, featuredImage, keywords, jsonLd = [], quickAnswer: suppliedQuickAnswer, slug = '' } = Astro.props;
 const { title, description } = frontmatter;
 const faqs = productFaqs(frontmatter.faqs ?? [], slug, frontmatter.category);
 const quickAnswer = suppliedQuickAnswer ?? faqs[0];
@@ -83,7 +84,7 @@ const steps = [
 ---
 
 <BaseLayout
-  title={title}
+  title={seoTitle ?? title}
   description={description}
   canonical={canonical}
   ogImage={ogImage}
@@ -237,6 +238,7 @@ const steps = [
       </p>
       <div class="mt-8 overflow-hidden rounded-2xl border border-line shadow-sm">
         <iframe
+          title="แผนที่ร้านอำพล อุบลราชธานี"
           src={BUSINESS.mapEmbed}
           width="100%"
           height="450"

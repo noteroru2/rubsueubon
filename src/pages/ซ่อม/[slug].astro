@@ -1,4 +1,6 @@
 ---
+import IntakeTip from '../../components/IntakeTip.astro';
+import { REPAIR_META_OVERRIDES } from '../../config/u1-seo-overrides';
 import { getCollection, render } from 'astro:content';
 import RepairLayout from '../../layouts/RepairLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
@@ -22,7 +24,7 @@ const { Content } = await render(entry);
 const {
   title,
   seoTitle,
-  description,
+  description: sourceDescription,
   slug,
   navLabel,
   category,
@@ -33,6 +35,8 @@ const {
   faqs,
 } = entry.data;
 const canonical = repairPath(slug);
+const meta = REPAIR_META_OVERRIDES[canonical];
+const description = meta?.description ?? sourceDescription;
 const ogImage =
   category === 'mobile'
     ? `${SITE.url}/images/repairs/mobile-broken-screen-before.webp`
@@ -93,7 +97,7 @@ if (faqs.length > 0) jsonLd.push(buildFAQPageSchema(faqs));
 
 <RepairLayout
   title={title}
-  seoTitle={seoTitle}
+  seoTitle={meta?.title ?? seoTitle}
   description={description}
   canonical={canonical}
   ogImage={ogImage}
@@ -110,5 +114,6 @@ if (faqs.length > 0) jsonLd.push(buildFAQPageSchema(faqs));
   </div>
   {category === 'mobile' && <RepairWorkGallery slot="evidence" />}
   {category === 'computer' && <ComputerRepairWorkGallery slot="evidence" />}
+  <IntakeTip path={canonical} />
   <Content />
 </RepairLayout>

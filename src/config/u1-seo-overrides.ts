@@ -10,8 +10,8 @@ export interface SeoMetaOverride {
  */
 export const SERVICE_META_OVERRIDES: Record<string, SeoMetaOverride> = {
   'รับซื้อมือถือ-อุบล': {
-    description:
-      'รับซื้อมือถือมือสอง อุบลราชธานี ทั้ง Samsung, OPPO, vivo, Xiaomi, Redmi, POCO และ realme ส่งรุ่น ความจุ รูปสภาพและตำหนิทาง LINE @buyhub เพื่อประเมินเบื้องต้น',
+    title: 'รับซื้อมือถือ Android อุบล | เช็กราคาจากรุ่นและสภาพจอ',
+    description: 'ขายมือถือ Samsung, OPPO, vivo หรือ Xiaomi ในอุบลราชธานี ส่งรุ่น ความจุ รูปจอและขอบเครื่องทาง LINE @buyhub เพื่อประเมินเบื้องต้นก่อนนัดตรวจ',
   },
   'รับซื้อคอมพิวเตอร์-อุบล': {
     description:
@@ -24,5 +24,16 @@ export const BLOG_META_OVERRIDES: Record<string, SeoMetaOverride> = {
     title: 'iPhone ติด iCloud ขายได้ไหม? เช็ก Find My ก่อนขาย',
     description:
       'ยังติด Apple ID หรือ Find My อยู่ขายได้ไหม? เช็ก Activation Lock วิธี Sign Out และล้างข้อมูลก่อนขาย iPhone อย่างปลอดภัย พร้อมเงื่อนไขการรับซื้อ',
+  },
+};
+
+export const REPAIR_META_OVERRIDES: Record<string, SeoMetaOverride> = {
+  '/ซ่อม/คอม-โน้ตบุ๊ก-อุบล/': {
+    title: 'ซ่อมคอม โน้ตบุ๊ก อุบล | เปิดไม่ติด จอดำ เครื่องช้า',
+    description: 'แจ้งรุ่นคอมพิวเตอร์หรือโน้ตบุ๊ก อาการตอนเปิดเครื่อง ไฟสถานะ และข้อความผิดพลาดให้ร้านอำพล อุบลราชธานี ตรวจสอบเบื้องต้นก่อนนำเครื่องมา',
+  },
+  '/ซ่อม/มือถือ-iphone-ipad-อุบล/': {
+    title: 'ซ่อมมือถือ iPhone iPad อุบล | จอแตก ทัชไม่ได้ ชาร์จไม่เข้า',
+    description: 'ติดต่อร้านอำพล อุบลราชธานี แจ้งรุ่นมือถือ iPhone หรือ iPad พร้อมรูปจอ อาการทัชหรือการชาร์จ เพื่อสอบถามขั้นตอนตรวจและอะไหล่ก่อนเดินทาง',
   },
 };
