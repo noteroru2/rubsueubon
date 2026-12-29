@@ -10,8 +10,8 @@ export interface SeoMetaOverride {
  */
 export const SERVICE_META_OVERRIDES: Record<string, SeoMetaOverride> = {
   'รับซื้อมือถือ-อุบล': {
-    title: 'รับซื้อมือถือ Android อุบล | เช็กราคาจากรุ่นและสภาพจอ',
-    description: 'ขายมือถือ Samsung, OPPO, vivo หรือ Xiaomi ในอุบลราชธานี ส่งรุ่น ความจุ รูปจอและขอบเครื่องทาง LINE @buyhub เพื่อประเมินเบื้องต้นก่อนนัดตรวจ',
+    title: 'รับซื้อมือถือ Android อุบลราชธานี เช็กราคาก่อนนำเครื่องมาขาย',
+    description: 'ขาย Samsung, OPPO, vivo หรือ Xiaomi ในอุบล ส่งรุ่น ความจุ รูปจอและขอบเครื่องทาง LINE @buyhub ถ้าจอดำให้แจ้งว่าโทรเข้าได้ไหม ก่อนนัดตรวจเครื่อง',
   },
   'รับซื้อคอมพิวเตอร์-อุบล': {
     description:
